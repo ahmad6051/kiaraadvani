@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#21132f">
+  <meta name="description" content="A little New Year surprise, made with smiles">
+  <title>A Little New Year Surprise ✨</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="fireworks" aria-hidden="true"></canvas>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <div id="petal-layer" aria-hidden="true"></div>
+  <div id="heart-layer" aria-hidden="true"></div>
+
+  <button class="music-control" id="musicToggle" aria-label="Play background music" title="Music on/off">
+    <span class="music-icon">♫</span><span class="music-label">Music off</span>
+  </button>
+
+  <main>
+    <section class="screen gate-screen active" id="gateScreen">
+      <div class="gate-card glass">
+        <div class="mini-flower">✿</div>
+        <p class="eyebrow">A little magic, just for you</p>
+        <h1>Something Special<br><em>Is Waiting For You</em> <span class="red-heart">♥</span></h1>
+        <p class="gate-subtitle">A tiny secret wrapped in flowers, stardust and love.</p>
+        <label class="sr-only" for="passwordInput">Secret password</label>
+        <div class="password-wrap">
+          <input id="passwordInput" type="password" placeholder="Enter Your Secret Password" autocomplete="off">
+          <button id="togglePassword" class="eye-button" type="button" aria-label="Show password">◉</button>
+        </div>
+        <button class="primary-button" id="unlockButton">Unlock Surprise <span>✧</span></button>
+        <p class="attempt-note" id="attemptNote" aria-live="polite">Three little chances. Make them count. ♡</p>
+        <p class="gate-foot">Made with a little extra smiles <span>✦</span></p>
+      </div>
+    </section>
+
+    <section class="screen welcome-screen" id="welcomeScreen">
+      <div class="welcome-content">
+        <p class="eyebrow reveal">A new chapter begins</p>
+        <div class="year-stamp reveal">✧ 2027 ✧</div>
+        <h2 class="welcome-title reveal">Happy New Year<br><span>2027</span> <b>♥</b></h2>
+        <p class="welcome-copy reveal">May your life always be filled with happiness,<br class="desktop-only"> smiles, and beautiful moments.</p>
+        <div class="welcome-divider reveal"><i></i> ✧ <i></i></div>
+        <button class="outline-button reveal" id="toLetter">Open your little surprise <span>→</span></button>
+      </div>
+      <div class="scroll-hint">A little magic is waiting below <span>↓</span></div>
+    </section>
+
+    <section class="screen letter-screen" id="letterScreen">
+      <div class="section-heading">
+        <p class="eyebrow">A little something from my heart</p>
+        <h2>For <em>you</em>, with smiles</h2>
+        <p>Some feelings are too lovely to leave unwritten.</p>
+      </div>
+      <div class="envelope-scene" id="envelopeScene">
+        <button class="envelope-button" id="openEnvelope" aria-label="Open your surprise letter">
+          <span class="envelope-glow"></span>
+          <span class="envelope-back"></span>
+          <span class="letter-peek"><span>With smiles</span><b>♥</b></span>
+          <span class="envelope-front"></span>
+          <span class="envelope-flap"></span>
+          <span class="wax-seal">♥</span>
+        </button>
+        <p class="envelope-caption" id="envelopeCaption">A Little Surprise For You <span>💌</span><small>Tap the envelope to open</small></p>
+      </div>
+      <article class="letter-card glass" id="letterCard" aria-live="polite">
+        <div class="letter-topline"><span>♡ A NOTE FOR YOU</span><span>01 / 01 / 2027</span></div>
+        <div class="letter-body" id="typedLetter"></div>
+        <div class="letter-signature">With warmest wishes, <em>Always</em> <span>♥</span></div>
+        <button class="primary-button letter-next" id="toFinal">There's one more thing <span>✧</span></button>
+      </article>
+    </section>
+
+    <section class="screen final-screen" id="finalScreen">
+      <div class="final-content">
+        <div class="gift-wrap" id="giftWrap">
+          <button class="gift-button" id="giftButton" aria-label="Open the gift">
+            <span class="gift-bow"></span><span class="gift-lid"></span><span class="gift-box"></span><span class="gift-ribbon"></span>
+          </button>
+          <p>One last little gift…</p>
+          <small>Tap to unwrap</small>
+        </div>
+        <div class="final-reveal" id="finalReveal">
+          <div class="jasmine-crown">✿　❀　✿</div>
+          <p class="eyebrow">For all the beautiful days ahead</p>
+          <h2>May your 2027<br><em>blossom beautifully</em></h2>
+          <p class="final-message">Keep smiling, keep shining, and never forget how wonderfully special you are. ❤️</p>
+          <div class="flower-row">❀　✿　❀　✿　❀</div>
+          <button class="outline-button" id="replayButton">Relive the magic ↻</button>
+        </div>
+      </div>
+      <footer>Crafted with smiles, wrapped in stardust <span>✦</span></footer>
+    </section>
+  </main>
+
+  <audio id="backgroundMusic" loop preload="none">
+    <source src="assets/romantic-music.mp3" type="audio/mpeg">
+  </audio>
+  <script src="script.js"></script>
+</body>
+</html>
