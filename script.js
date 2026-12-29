@@ -5,7 +5,7 @@
 const CONFIG = {
   password: "luckyman", // Change this secret password
   herName: "[MooN]",   // Example: "Ayesha"
-  letter: `Dear [luckyman],
+  letter: `Dear [MOON],
 
 As this beautiful new year begins, I want to remind you of something special: **Never let the words of others steal your happiness or take away your beautiful smile.** ❤️
 
